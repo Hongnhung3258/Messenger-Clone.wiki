@@ -1,15 +1,15 @@
-# Overview
-Messenger Clone 2023 is a full-stack, real-time messaging application inspired by Facebook Messenger. It utilizes modern web development frameworks and tools such as Next.js 13, React, TailwindCSS, Prisma, MongoDB, NextAuth, and Pusher to create a responsive, scalable, and interactive chat application. The project demonstrates key features like user authentication, real-time messaging, and database management.
+# Tổng quan
+Messenger Clone 2023 là một ứng dụng nhắn tin thời gian thực, lấy cảm hứng từ Facebook Messenger. Dự án sử dụng các công nghệ phát triển web hiện đại như Next.js 13, React, TailwindCSS, Prisma, MongoDB, NextAuth, và Pusher để xây dựng một ứng dụng chat tương tác, có khả năng mở rộng và phản hồi nhanh. Ứng dụng này trình bày các tính năng quan trọng như xác thực người dùng, nhắn tin thời gian thực và quản lý cơ sở dữ liệu.
 
-# Features:
-Real-Time Messaging: Messages update instantly across users' devices using Pusher, ensuring real-time communication between users.
-User Authentication: Secure login and user sessions are managed through NextAuth, supporting multiple authentication methods.
-Database Management: Prisma and MongoDB provide a robust backend to handle conversations, user data, and message histories.
-Responsive Design: Styled with TailwindCSS, the application is fully responsive, offering a smooth user experience on both mobile and desktop devices.
+# Tính năng:
+Nhắn tin thời gian thực: Tin nhắn được cập nhật tức thời trên tất cả các thiết bị của người dùng nhờ Pusher, đảm bảo khả năng giao tiếp liền mạch.
+Xác thực người dùng: Bảo mật đăng nhập và phiên người dùng được quản lý thông qua NextAuth, hỗ trợ nhiều phương thức xác thực.
+Quản lý cơ sở dữ liệu: Prisma và MongoDB cung cấp backend mạnh mẽ để quản lý các cuộc hội thoại, dữ liệu người dùng và lịch sử tin nhắn.
+Thiết kế đáp ứng: Ứng dụng được xây dựng với TailwindCSS, đảm bảo giao diện người dùng mượt mà trên cả thiết bị di động và máy tính để bàn.
 
-# Technology Stack
-Frontend: Built with React and Next.js 13, providing server-side rendering for optimal performance.
-Backend: Utilizes Prisma as the ORM and MongoDB as the database to handle data interactions efficiently.
-Authentication: NextAuth is integrated for managing user authentication.
-Real-Time Updates: Pusher is implemented to push real-time message updates.
-Styling: The application is styled using TailwindCSS, ensuring modern and flexible design principles.
+# Công nghệ sử dụng
+Frontend: Sử dụng React và Next.js 13 với khả năng render phía server để tăng hiệu suất.
+Backend: Prisma được sử dụng làm ORM và MongoDB làm cơ sở dữ liệu, đảm bảo tương tác dữ liệu hiệu quả.
+Xác thực: NextAuth được tích hợp để quản lý xác thực người dùng.
+Cập nhật thời gian thực: Pusher được sử dụng để đẩy các thông báo và cập nhật tin nhắn thời gian thực.
+Giao diện: Ứng dụng được thiết kế với TailwindCSS, cung cấp giao diện hiện đại và linh hoạt.
